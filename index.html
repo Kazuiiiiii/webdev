@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ali Nur Rahmatulloh — Biodata & Portofolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero" id="home">
+    <div class="container hero-nav-wrap">
+      <nav class="navbar">
+        <a href="#home" class="nav-brand">Ali Nur Rahmatulloh</a>
+
+        <ul class="nav-links">
+          <li><a href="#home" data-scroll>Beranda</a></li>
+          <li><a href="#experience" data-scroll>Pengalaman</a></li>
+          <li><a href="#about" class="nav-tag" data-scroll>Bandung, Jawa Barat</a></li>
+          <li><a href="#skills" data-scroll>Keahlian</a></li>
+          <li><a href="#contact" data-scroll>Sosial Media</a></li>
+        </ul>
+
+        <a href="https://www.linkedin.com/in/ali-rahmatulloh-baa683294/" target="_blank" rel="noopener" class="nav-action">
+          <span>LinkedIn</span>
+          <span>↗</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="container hero-center">
+      <h1 class="hero-title">
+        Ali Nur Rahmatulloh<br />
+        Future Meteorologist
+      </h1>
+    </div>
+
+    <div class="container hero-bottom">
+      <p class="hero-subtitle" id="hero-headline"></p>
+      <a href="#experience" class="btn-pill btn-white" data-scroll>Lihat Pengalaman</a>
+    </div>
+  </header>
+
+  <section class="journey-section" id="experience">
+    <div class="container">
+      <span class="pill-badge">REKAM JEJAK</span>
+      <h2 class="section-title">
+        Jelajahi Pengalaman<br />
+        Organisasi &amp; Kepanitiaan
+      </h2>
+    </div>
+
+    <div class="carousel-wrapper">
+      <div class="carousel-stage" id="carousel-stage"></div>
+
+      <div class="carousel-controls">
+        <button class="nav-circle-btn" id="prev-btn" aria-label="Sebelumnya">←</button>
+        <span class="carousel-caption" id="carousel-indicator">1 / 4 · Geser atau Klik Kartu</span>
+        <button class="nav-circle-btn" id="next-btn" aria-label="Berikutnya">→</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-header">
+        <div>
+          <span class="pill-badge">TENTANG SAYA</span>
+        </div>
+        <p class="about-summary" id="about-text"></p>
+      </div>
+
+      <div class="bento-grid" id="skills">
+        <div class="bento-card bento-dark">
+          <div>
+            <div class="bento-top-row">
+              <div class="bento-icon-box">🎓</div>
+              <button class="toggle-pill" id="edu-toggle" type="button">
+                <span id="edu-toggle-label">ITB (2025–Sekarang)</span>
+                <span class="toggle-dot"></span>
+              </button>
+            </div>
+            <div class="edu-content-wrap" id="edu-content-wrap">
+              <div class="edu-title" id="edu-title"></div>
+              <div class="edu-period" id="edu-period"></div>
+              <p class="bento-dark-text" id="edu-desc"></p>
+            </div>
+          </div>
+          <div>
+            <a href="https://www.linkedin.com/in/ali-rahmatulloh-baa683294/" target="_blank" rel="noopener" class="btn-pill btn-white btn-full">
+              Profil LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="bento-card bento-photo">
+          <span class="glass-badge">Profil Singkat</span>
+          <div class="bento-photo-caption">
+            <strong>Ali Nur Rahmatulloh</strong> (Ali)<br />
+            <span>Bandung, Jawa Barat</span>
+            <div class="hobby-pills">
+              <span class="hobby-pill">🏐 Voli</span>
+              <span class="hobby-pill">🏀 Basket</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card bento-light">
+          <div>
+            <div class="bento-metric-title">Keahlian</div>
+            <div class="bento-metric-sub">Tingkat Penguasaan</div>
+            <p class="bento-light-desc">
+              Daftar keahlian utama yang tercantum dalam biodata pribadi.
+            </p>
+          </div>
+
+          <div class="skill-matrix" id="skill-matrix"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid" id="stats-grid"></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="social-bar">
+        <a href="https://www.linkedin.com/in/ali-rahmatulloh-baa683294/" target="_blank" rel="noopener" class="social-chip">
+          LinkedIn ↗
+        </a>
+        <a href="https://instagram.com/aalllnr" target="_blank" rel="noopener" class="social-chip">
+          Instagram (@aalllnr) ↗
+        </a>
+        <a href="https://www.tiktok.com/@aaaaaallllllnr?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener" class="social-chip">
+          TikTok (@aaaaaallllllnr) ↗
+        </a>
+      </div>
+      <p>© 2026 Ali Nur Rahmatulloh · Bandung, Jawa Barat</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="detail-modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Tutup">✕</button>
+      <span class="pill-badge" id="modal-year">Periode</span>
+      <h3 class="modal-heading" id="modal-title">Judul Peran</h3>
+      <p class="modal-org" id="modal-org">Organisasi / Acara</p>
+      <p class="modal-desc" id="modal-desc">Deskripsi lengkap.</p>
+      <a href="https://www.linkedin.com/in/ali-rahmatulloh-baa683294/" target="_blank" rel="noopener" class="btn-pill btn-dark btn-full">
+        Lihat di LinkedIn ↗
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const BIODATA = {
+      namaLengkap: "Ali Nur Rahmatulloh",
+      panggilan: "Ali",
+      lokasi: "Bandung, Jawa Barat",
+      headline: "Mahasiswa Sarjana Meteorologi di Institut Teknologi Bandung (ITB) dengan minat pada sektor energi dan keberlanjutan, khususnya energi terbarukan dan pembangunan berkelanjutan.",
+      about: "Halo, saya Ali Nur Rahmatulloh (biasa dipanggil Ali), berdomisili di Bandung, Jawa Barat. Saat ini saya menempuh pendidikan sarjana Meteorologi di Institut Teknologi Bandung (ITB) dengan ketertarikan pada sektor energi dan keberlanjutan, khususnya energi terbarukan dan pembangunan berkelanjutan. Di luar aktivitas akademik dan kepanitiaan, saya memiliki hobi bermain voli dan basket.",
+
+      educations: [
+        {
+          toggleLabel: "ITB (2025–Sekarang)",
+          institution: "Institut Teknologi Bandung (ITB)",
+          period: "2025 – Sekarang · IPK: 3,01",
+          detail: "Program Studi Sarjana Meteorologi. Keahlian yang dipelajari dan dikembangkan meliputi Visualisasi Data dan Analisis Data."
+        },
+        {
+          toggleLabel: "SMA Semesta (2023–2024)",
+          institution: "SMA Semesta Bilingual Boarding School Semarang",
+          period: "2023 – 2024 · Rata-rata Rapor: 87,8",
+          detail: "Fokus akademik dan keahlian meliputi Matematika, Fisika, Astronomi, English as Second Language (ESL), serta Bahasa Asing."
+        }
+      ],
+
+      experiences: [
+        {
+          title: "Hubungan Masyarakat",
+          org: "BizVariz",
+          year: "Jul 2023 – Jun 2024",
+          desc: "Sebuah organisasi siswa SMA yang bergerak di bidang kerohanian agama Islam. Bertanggung jawab memastikan kelancaran kerja sama organisasi dengan berbagai pihak eksternal yang menjalin kemitraan.",
+          tags: ["Humas", "Kemitraan"],
+          image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          title: "Staf PSDM",
+          org: "TPB Cup ITB 2025",
+          year: "Sep 2025 – Mei 2026",
+          desc: "Mendukung pengembangan dan koordinasi panitia sebagai bagian dari staf Pengembangan Sumber Daya Manusia (PSDM) TPB Cup ITB 2025 melalui pemantauan progres kerja, membantu divisi yang membutuhkan tambahan tenaga, serta menyelenggarakan sesi penyambutan daring (online welcoming party) bagi panitia non-lapangan. Berhasil memfasilitasi keterlibatan peserta sebagai Game Master sehingga acara berjalan lancar dan mencapai tujuan yang diharapkan.",
+          tags: ["PSDM", "Game Master", "Koordinasi"],
+          image: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          title: "Staf Divisi Ekstrakampus",
+          org: "OSKM ITB 2026",
+          year: "Jul – Agu 2026",
+          desc: "Bertugas sebagai staf pada bidang Relasi, khususnya di divisi Ekstrakampus. Berperan dalam membangun kolaborasi serta menjembatani komunikasi antara OSKM ITB 2026 dengan sejumlah mitra media (media partner).",
+          tags: ["Relasi", "Media Partner"],
+          image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          title: "Staf Divisi Sistem",
+          org: "Pemilu HMME “Atmosphaira” ITB 2027",
+          year: "Okt – Des 2026",
+          desc: "Bagian dari staf divisi Sistem pada Pemilu HMME \"Atmosphaira\" ITB 2027 yang merancang alur pelaksanaan pemilihan, termasuk menyusun regulasi, aturan, serta prosedur pemilihan.",
+          tags: ["Sistem Pemilu", "Regulasi"],
+          image: "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=800&q=80"
+        }
+      ],
+
+      skills: [
+        { name: "Trilingual (ID, Jawa, EN)", level: 9, score: "9/10" },
+        { name: "Problem Solving", level: 8, score: "8/10" },
+        { name: "Analisis Data", level: 7, score: "7/10" },
+        { name: "Visualisasi Data", level: 7, score: "7/10" }
+      ],
+
+      stats: [
+        { value: "3,01", label: "IPK ITB (2025–Sekarang)" },
+        { value: "87,8", label: "Rata-rata Rapor SMA" },
+        { value: "4", label: "Pengalaman Organisasi & Event" },
+        { value: "3 Bahasa", label: "Indonesia, Jawa & Inggris" }
+      ]
+    };
+
+    function smoothScrollTo(targetY, duration = 850) {
+      const startY = window.pageYOffset;
+      const diff = targetY - startY;
+      let startTime = null;
+
+      function easeInOutCubic(t) {
+        return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      }
+
+      function step(timestamp) {
+        if (!startTime) startTime = timestamp;
+        const elapsed = timestamp - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        window.scrollTo(0, startY + diff * easeInOutCubic(progress));
+        if (elapsed < duration) requestAnimationFrame(step);
+      }
+
+      requestAnimationFrame(step);
+    }
+
+    document.querySelectorAll('a[data-scroll]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          const targetEl = document.querySelector(href);
+          if (targetEl) {
+            e.preventDefault();
+            const topPos = targetEl.getBoundingClientRect().top + window.pageYOffset - 16;
+            smoothScrollTo(topPos, 850);
+          }
+        }
+      });
+    });
+
+    document.getElementById("hero-headline").textContent = BIODATA.headline;
+    document.getElementById("about-text").textContent = BIODATA.about;
+
+    let activeIndex = 2;
+    const stage = document.getElementById("carousel-stage");
+    const indicator = document.getElementById("carousel-indicator");
+    const cardElements = [];
+
+    BIODATA.experiences.forEach((item, idx) => {
+      const card = document.createElement("article");
+      card.className = "exp-card";
+      card.innerHTML = `
+        <img src="${item.image}" alt="${item.title}" class="exp-card-bg" />
+        <div class="exp-card-content">
+          <div class="card-header-row">
+            <h3 class="card-title">${item.title} · ${item.org}</h3>
+            <span class="card-year">${item.year}</span>
+          </div>
+          <p class="card-desc">${item.desc}</p>
+          <div class="card-tags">
+            ${item.tags.map(t => `<span class="card-tag">${t}</span>`).join("")}
+          </div>
+          <button class="card-btn" type="button">Lihat Detail</button>
+        </div>
+      `;
+
+      card.addEventListener("click", () => {
+        if (idx !== activeIndex) {
+          activeIndex = idx;
+          updateCarouselPositions();
+        } else {
+          openModal(item);
+        }
+      });
+
+      stage.appendChild(card);
+      cardElements.push(card);
+    });
+
+    function updateCarouselPositions() {
+      const total = BIODATA.experiences.length;
+      indicator.textContent = `${activeIndex + 1} / ${total} · Geser atau Klik Kartu`;
+
+      cardElements.forEach((card, idx) => {
+        let rel = (idx - activeIndex + total) % total;
+        if (rel === total - 1) rel = -1;
+
+        card.classList.remove("slot-left", "slot-center", "slot-right", "slot-hidden");
+
+        if (rel === 0) {
+          card.classList.add("slot-center");
+        } else if (rel === -1) {
+          card.classList.add("slot-left");
+        } else if (rel === 1) {
+          card.classList.add("slot-right");
+        } else {
+          card.classList.add("slot-hidden");
+        }
+      });
+    }
+
+    document.getElementById("prev-btn").addEventListener("click", () => {
+      activeIndex = (activeIndex - 1 + BIODATA.experiences.length) % BIODATA.experiences.length;
+      updateCarouselPositions();
+    });
+
+    document.getElementById("next-btn").addEventListener("click", () => {
+      activeIndex = (activeIndex + 1) % BIODATA.experiences.length;
+      updateCarouselPositions();
+    });
+
+    let eduIndex = 0;
+    const eduWrap = document.getElementById("edu-content-wrap");
+    const eduToggleLabel = document.getElementById("edu-toggle-label");
+    const eduTitle = document.getElementById("edu-title");
+    const eduPeriod = document.getElementById("edu-period");
+    const eduDesc = document.getElementById("edu-desc");
+
+    function renderEducationText() {
+      const current = BIODATA.educations[eduIndex];
+      eduToggleLabel.textContent = current.toggleLabel;
+      eduTitle.textContent = current.institution;
+      eduPeriod.textContent = current.period;
+      eduDesc.textContent = current.detail;
+    }
+
+    document.getElementById("edu-toggle").addEventListener("click", () => {
+      eduWrap.classList.add("fading");
+      setTimeout(() => {
+        eduIndex = (eduIndex + 1) % BIODATA.educations.length;
+        renderEducationText();
+        eduWrap.classList.remove("fading");
+      }, 220);
+    });
+
+    const skillMatrix = document.getElementById("skill-matrix");
+    BIODATA.skills.forEach(skill => {
+      let dotsHTML = "";
+      for (let i = 1; i <= 10; i++) {
+        dotsHTML += `<span class="dot ${i <= skill.level ? "active" : ""}"></span>`;
+      }
+      skillMatrix.innerHTML += `
+        <div class="skill-row">
+          <span class="skill-name" title="${skill.name}">${skill.name}</span>
+          <div class="dots-group">${dotsHTML}</div>
+          <span class="skill-score">${skill.score}</span>
+        </div>
+      `;
+    });
+
+    const statsGrid = document.getElementById("stats-grid");
+    BIODATA.stats.forEach(stat => {
+      statsGrid.innerHTML += `
+        <div>
+          <div class="stat-number">${stat.value}</div>
+          <div class="stat-label">${stat.label}</div>
+        </div>
+      `;
+    });
+
+    const modal = document.getElementById("detail-modal");
+    function openModal(item) {
+      document.getElementById("modal-year").textContent = item.year;
+      document.getElementById("modal-title").textContent = item.title;
+      document.getElementById("modal-org").textContent = item.org;
+      document.getElementById("modal-desc").textContent = item.desc;
+      modal.classList.add("open");
+    }
+
+    document.getElementById("modal-close").addEventListener("click", () => {
+      modal.classList.remove("open");
+    });
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.classList.remove("open");
+    });
+
+    updateCarouselPositions();
+    renderEducationText();
+  </script>
+</body>
+</html>
